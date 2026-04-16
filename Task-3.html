@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PowerFit Gym</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0f19;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: url("https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e") no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  padding: 50px;
+}
+
+.hero-content h1 {
+  font-size: 55px;
+  color: #ff3c3c;
+}
+
+.hero-content p {
+  font-size: 20px;
+}
+
+.btn {
+  padding: 15px 30px;
+  background: #ff3c3c;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  text-align: center;
+}
+
+.feature img {
+  width: 60px;
+}
+
+/* WORKOUT */
+.workout {
+  padding: 40px;
+}
+
+.workout h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.day {
+  display: flex;
+  gap: 20px;
+  background: #1a2235;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  align-items: center;
+}
+
+.day img {
+  width: 200px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.day-content {
+  flex: 1;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 40px;
+  background: #ff3c3c;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>POWERFIT GYM</h1>
+    <p>Transform your body. Transform your life.</p>
+    <button class="btn">Book Free Trial</button>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature">
+    <img src="https://img.icons8.com/ios-filled/100/ffffff/trainer.png"/>
+    <p>Expert Trainers</p>
+  </div>
+  <div class="feature">
+    <img src="https://img.icons8.com/ios-filled/100/ffffff/time.png"/>
+    <p>Flexible Timings</p>
+  </div>
+  <div class="feature">
+    <img src="https://img.icons8.com/ios-filled/100/ffffff/dumbbell.png"/>
+    <p>Modern Equipment</p>
+  </div>
+</section>
+
+<!-- WORKOUT PLAN -->
+<section class="workout">
+  <h2>💪 Beginner Workout Plan</h2>
+
+  <!-- Day 1 -->
+  <div class="day">
+    <img src="https://images.unsplash.com/photo-1579758629938-03607ccdbaba">
+    <div class="day-content">
+      <h3>Day 1 – Chest & Triceps</h3>
+      <p>Bench Press – 3 sets</p>
+      <p>Push-ups – 3 sets</p>
+      <p>Dumbbell Press – 3 sets</p>
+    </div>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="day">
+    <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
+    <div class="day-content">
+      <h3>Day 2 – Back & Biceps</h3>
+      <p>Lat Pulldown – 3 sets</p>
+      <p>Dumbbell Rows – 3 sets</p>
+      <p>Bicep Curls – 3 sets</p>
+    </div>
+  </div>
+
+  <!-- Day 3 -->
+  <div class="day">
+    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+    <div class="day-content">
+      <h3>Day 3 – Legs</h3>
+      <p>Squats – 3 sets</p>
+      <p>Leg Press – 3 sets</p>
+      <p>Lunges – 3 sets</p>
+    </div>
+  </div>
+
+  <!-- Day 4 -->
+  <div class="day">
+    <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1">
+    <div class="day-content">
+      <h3>Day 4 – Cardio + Core</h3>
+      <p>Treadmill – 15–20 mins</p>
+      <p>Plank – 3 sets</p>
+      <p>Crunches – 3 sets</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>🚀 Start Your Fitness Journey Today</h2>
+  <button class="btn">Join Now</button>
+</section>
+
+</body>
+</html>
