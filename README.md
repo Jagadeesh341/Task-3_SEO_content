@@ -1,10 +1,10 @@
-# 💪 PowerFit Gym Project
+# PowerFit Gym Workout plan
 
 A complete fitness project combining a **modern gym website**, **UGC video ad scripts**, and a **beginner workout plan** for users in Surampalem.
 
 
 
-## 🎯 Features
+##  Features
 
 * Responsive dark-themed gym website
 * AI-inspired video ad concepts
@@ -14,7 +14,7 @@ A complete fitness project combining a **modern gym website**, **UGC video ad sc
 
 ---
 
-## 🏋️ Beginner Workout Plan
+## Beginner Workout Plan
 
 Based on your document :
 
@@ -63,7 +63,7 @@ Based on your document :
 
 ---
 
-## 📢 Why This Project Matters
+## Why This Project Matters
 
 * Combines **web development + marketing**
 * Solves real beginner fitness problems
